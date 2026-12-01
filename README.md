@@ -4,7 +4,13 @@ One such city is Bielsko-Biała, where construction of a data center at the form
 I wanted to explore the potential impact of such a building on local residents.
 Using data available from other data centers, including those in the United Kingdom, I created a simplified model that represents the impact area as concentric circles.
 This is a highly simplified model that does not account for many factors, such as sound propagation or terrain-related limitations.
-The project generates an interactive map of illustrative noise zones around a selected source. You can move the marker and switch between profiles; the legend displays the noise levels and radii for the active profile. The HTML map is saved in the `output/` directory.
+The project generates an interactive map of illustrative noise zones around a selected source. Move the marker to change the source location, switch between profiles, and edit the noise levels, radii, and colors in the legend. Profile edits are saved in the browser and can be reset. The HTML map is saved in the `output/` directory.
+
+## Map preview
+
+The preview shows the Bielsko-Biała map with the EdgeConneX DUB04 Scenario C profile selected. The colored rings represent illustrative noise levels and their estimated radii, not measured noise contours.
+
+![Interactive noise map showing the EdgeConneX DUB04 Scenario C profile in Bielsko-Biała](output/PICTURE_1.png)
 
 ## Running the project
 

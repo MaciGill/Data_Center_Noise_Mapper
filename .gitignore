@@ -16,6 +16,7 @@ __pycache__/
 !/data/noise_profiles.json
 /output/*
 !/output/.gitkeep
+!/output/PICTURE_1.png
 
 # Jupyter and operating-system files
 .ipynb_checkpoints/
