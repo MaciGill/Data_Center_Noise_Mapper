@@ -1,33 +1,80 @@
 {
   "profiles": [
     {
-      "id": "graven_hill",
-      "name": "Graven Hill",
-      "source": "Noise and Vibration Assessment – Scenario 3",
-      "description": "Demo profile based on the Graven Hill report",
+      "id": "graven_hill_s3",
+      "name": "Graven Hill – Scenario 3",
+      "location": "Bicester, United Kingdom",
+      "source": "SLR Consulting, Noise and Vibration Assessment, 14 November 2025, Figure 3, Appendix C",
+      "scenario": "Normal operations – Scenario 3, with mitigation",
+      "period": "Day and night assessment",
+      "method": "area_equivalent_visual_estimate",
+      "status": "provisional_estimate",
       "levels": [
-        {"db": 65, "radius_m": 100, "color": "#8B0000"},
-        {"db": 60, "radius_m": 180, "color": "#E53935"},
-        {"db": 55, "radius_m": 280, "color": "#FB8C00"},
-        {"db": 50, "radius_m": 400, "color": "#FDD835"},
-        {"db": 45, "radius_m": 550, "color": "#7CB342"},
-        {"db": 40, "radius_m": 720, "color": "#26A69A"},
-        {"db": 35, "radius_m": 900, "color": "#42A5F5"}
+        {"db": 65, "radius_m": 25, "color": "#253494"},
+        {"db": 60, "radius_m": 60, "color": "#2C7FB8"},
+        {"db": 55, "radius_m": 100, "color": "#D7191C"},
+        {"db": 50, "radius_m": 150, "color": "#FDAE61"},
+        {"db": 45, "radius_m": 200, "color": "#FFFFBF"},
+        {"db": 40, "radius_m": 275, "color": "#A6D96A"},
+        {"db": 35, "radius_m": 400, "color": "#1A9641"}
       ]
     },
     {
-      "id": "demo_profile",
-      "name": "Test profile",
-      "source": "Demo data",
-      "description": "Example profile for testing profile switching",
+      "id": "dub04_a",
+      "name": "EdgeConneX DUB04 – Scenario A",
+      "location": "Dublin, Ireland",
+      "source": "Environmental Impact Assessment Report, January 2019, Figure 10.5",
+      "scenario": "Typical operation",
+      "period": "Normal operation",
+      "method": "area_equivalent_visual_estimate",
+      "status": "provisional_estimate",
       "levels": [
-        {"db": 65, "radius_m": 150, "color": "#8B0000"},
-        {"db": 60, "radius_m": 250, "color": "#E53935"},
-        {"db": 55, "radius_m": 380, "color": "#FB8C00"},
-        {"db": 50, "radius_m": 520, "color": "#FDD835"},
-        {"db": 45, "radius_m": 680, "color": "#7CB342"},
-        {"db": 40, "radius_m": 850, "color": "#26A69A"},
-        {"db": 35, "radius_m": 1100, "color": "#42A5F5"}
+        {"db": 65, "radius_m": 10, "color": "#542788"},
+        {"db": 60, "radius_m": 25, "color": "#998EC3"},
+        {"db": 55, "radius_m": 50, "color": "#F1A340"},
+        {"db": 50, "radius_m": 75, "color": "#F7F7F7"},
+        {"db": 45, "radius_m": 125, "color": "#B35806"},
+        {"db": 40, "radius_m": 225, "color": "#FEE08B"},
+        {"db": 35, "radius_m": 400, "color": "#1A9850"}
+      ]
+    },
+    {
+      "id": "dub04_b",
+      "name": "EdgeConneX DUB04 – Scenario B",
+      "location": "Dublin, Ireland",
+      "source": "Environmental Impact Assessment Report, January 2019, Figure 10.6",
+      "scenario": "Emergency operation – all generators",
+      "period": "Emergency operation",
+      "method": "area_equivalent_visual_estimate",
+      "status": "provisional_estimate",
+      "levels": [
+        {"db": 70, "radius_m": 25, "color": "#542788"},
+        {"db": 65, "radius_m": 50, "color": "#8073AC"},
+        {"db": 60, "radius_m": 100, "color": "#B2ABD2"},
+        {"db": 55, "radius_m": 175, "color": "#F1A340"},
+        {"db": 50, "radius_m": 250, "color": "#E66101"},
+        {"db": 45, "radius_m": 350, "color": "#FEE08B"},
+        {"db": 40, "radius_m": 450, "color": "#A6D96A"},
+        {"db": 35, "radius_m": 550, "color": "#1A9850"}
+      ]
+    },
+    {
+      "id": "dub04_c",
+      "name": "EdgeConneX DUB04 – Scenario C",
+      "location": "Dublin, Ireland",
+      "source": "Environmental Impact Assessment Report, January 2019, Figure 10.7",
+      "scenario": "Typical operation with generator testing",
+      "period": "Generator testing",
+      "method": "area_equivalent_visual_estimate",
+      "status": "provisional_estimate",
+      "levels": [
+        {"db": 65, "radius_m": 15, "color": "#542788"},
+        {"db": 60, "radius_m": 30, "color": "#8073AC"},
+        {"db": 55, "radius_m": 60, "color": "#F1A340"},
+        {"db": 50, "radius_m": 100, "color": "#E66101"},
+        {"db": 45, "radius_m": 150, "color": "#FEE08B"},
+        {"db": 40, "radius_m": 250, "color": "#A6D96A"},
+        {"db": 35, "radius_m": 400, "color": "#1A9850"}
       ]
     }
   ]
